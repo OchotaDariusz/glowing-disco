@@ -1,0 +1,142 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.aistudio.magicposer.kqmzxv" >
+4
+5    <uses-sdk
+5-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:5:5-7:41
+6        android:minSdkVersion="26"
+6-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:6:9-35
+7        android:targetSdkVersion="36" />
+7-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:7:9-38
+8
+9    <uses-feature
+9-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:9:5-11:35
+10        android:glEsVersion="0x00030000"
+10-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:10:9-41
+11        android:required="true" />
+11-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:11:9-32
+12
+13    <permission
+13-->[androidx.core:core:1.16.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\9263edf57f5d1c004d01890dea08fcce\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.aistudio.magicposer.kqmzxv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.16.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\9263edf57f5d1c004d01890dea08fcce\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.16.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\9263edf57f5d1c004d01890dea08fcce\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.aistudio.magicposer.kqmzxv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.16.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\9263edf57f5d1c004d01890dea08fcce\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.16.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\9263edf57f5d1c004d01890dea08fcce\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:13:5-31:19
+20        android:allowBackup="true"
+20-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:14:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.16.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\9263edf57f5d1c004d01890dea08fcce\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:icon="@mipmap/ic_launcher"
+23-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:15:9-43
+24        android:label="@string/app_name"
+24-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:16:9-41
+25        android:roundIcon="@mipmap/ic_launcher_round"
+25-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:17:9-54
+26        android:supportsRtl="true"
+26-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:18:9-35
+27        android:theme="@style/Theme.MagicPoser" >
+27-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:19:9-48
+28        <activity
+28-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:20:9-30:20
+29            android:name="com.example.MainActivity"
+29-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:21:13-52
+30            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+30-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:22:13-98
+31            android:exported="true"
+31-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:23:13-36
+32            android:theme="@style/Theme.MagicPoser" >
+32-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:24:13-52
+33            <intent-filter>
+33-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:25:13-29:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:26:17-69
+34-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:26:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:28:17-77
+36-->S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\tmp\manifest\test\debug\tempFile2ProcessTestManifest8307879284382958577.xml:28:27-74
+37            </intent-filter>
+38        </activity>
+39        <activity
+39-->[androidx.compose.ui:ui-tooling-android:1.8.1] C:\Users\ochot\.gradle\caches\9.9.1\transforms\df382c3dc527234b7260528506fdaf29\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+40            android:name="androidx.compose.ui.tooling.PreviewActivity"
+40-->[androidx.compose.ui:ui-tooling-android:1.8.1] C:\Users\ochot\.gradle\caches\9.9.1\transforms\df382c3dc527234b7260528506fdaf29\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+41            android:exported="true" />
+41-->[androidx.compose.ui:ui-tooling-android:1.8.1] C:\Users\ochot\.gradle\caches\9.9.1\transforms\df382c3dc527234b7260528506fdaf29\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+42
+43        <provider
+43-->[androidx.emoji2:emoji2:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\46028fc0bfbd742de2f6d3ef05064a4b\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+44            android:name="androidx.startup.InitializationProvider"
+44-->[androidx.emoji2:emoji2:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\46028fc0bfbd742de2f6d3ef05064a4b\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+45            android:authorities="com.aistudio.magicposer.kqmzxv.androidx-startup"
+45-->[androidx.emoji2:emoji2:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\46028fc0bfbd742de2f6d3ef05064a4b\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+46            android:exported="false" >
+46-->[androidx.emoji2:emoji2:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\46028fc0bfbd742de2f6d3ef05064a4b\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+47            <meta-data
+47-->[androidx.emoji2:emoji2:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\46028fc0bfbd742de2f6d3ef05064a4b\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+48                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+48-->[androidx.emoji2:emoji2:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\46028fc0bfbd742de2f6d3ef05064a4b\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+49                android:value="androidx.startup" />
+49-->[androidx.emoji2:emoji2:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\46028fc0bfbd742de2f6d3ef05064a4b\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+50            <meta-data
+50-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\1c18614334361bb2a16d7108bd219edd\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:29:13-31:52
+51                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+51-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\1c18614334361bb2a16d7108bd219edd\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:30:17-78
+52                android:value="androidx.startup" />
+52-->[androidx.lifecycle:lifecycle-process:2.9.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\1c18614334361bb2a16d7108bd219edd\transformed\lifecycle-process-2.9.0\AndroidManifest.xml:31:17-49
+53            <meta-data
+53-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+54                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+54-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+55                android:value="androidx.startup" />
+55-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+56        </provider>
+57
+58        <receiver
+58-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+59            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+59-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+60            android:directBootAware="false"
+60-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+61            android:enabled="true"
+61-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+62            android:exported="true"
+62-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+63            android:permission="android.permission.DUMP" >
+63-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+64            <intent-filter>
+64-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+65                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+65-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+65-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+66            </intent-filter>
+67            <intent-filter>
+67-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+68                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+68-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+68-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+69            </intent-filter>
+70            <intent-filter>
+70-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+71                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+72            </intent-filter>
+73            <intent-filter>
+73-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+74                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+74-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ochot\.gradle\caches\9.9.1\transforms\0910329ccaf03a308c43950cd73f6a25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+75            </intent-filter>
+76        </receiver>
+77    </application>
+78
+79</manifest>

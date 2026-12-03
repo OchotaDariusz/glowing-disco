@@ -1,0 +1,8 @@
+com.example.app-pngs-0 S:\Work\AI\GitHub\glowing-disco\app\build\generated\res\pngs\release
+com.example.app-updated_navigation_xml-1 S:\Work\AI\GitHub\glowing-disco\app\build\generated\updated_navigation_xml\release
+com.example.app-packageReleaseResources-2 S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.example.app-packageReleaseResources-3 S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.example.app-release-4 S:\Work\AI\GitHub\glowing-disco\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.example.app-main-5 S:\Work\AI\GitHub\glowing-disco\app\src\main\res
+com.example.app-release-6 S:\Work\AI\GitHub\glowing-disco\app\src\release\res
+gradleHome-0 C:\Users\ochot\.gradle
